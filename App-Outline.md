@@ -19,3 +19,6 @@ Ahoy will be a very user-friendly application allowing users to view data maps, 
 
 Design (Rough Draft): 
 ![Wireframes=sy](https://user-images.githubusercontent.com/90871217/227827386-e37e87de-6b36-47b5-85f5-b1a8e7598848.png)
+
+![ahoy wf](https://user-images.githubusercontent.com/90871217/228897079-19480e1c-f8dc-4ebf-b788-a0760d75816e.png)
+

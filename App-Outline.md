@@ -31,6 +31,7 @@ There are a lot of aspects to this application the main functionality pieces are
 -	Map page will provide search bar to look for other bodies of water
 -	Profile page users can access their profile.
 -	Wiki page allows users to chat and create group messages.
+
 Future updates:
 -	On map page the function to set “home” to a lake/ocean.
 -	On map page restaurant/gas station “hot spots” data will be available 

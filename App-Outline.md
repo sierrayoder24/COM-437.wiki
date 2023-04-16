@@ -37,6 +37,7 @@ Future updates:
 -	On map page the function to set “home” to a lake/ocean.
 -	On map page restaurant/gas station “hot spots” data will be available 
 -	On the profile page users can view friends list and user data will be accessible once database is linked
+-       Users will be notified when friends have launched their boat on to the lake/ocean
 
 
 

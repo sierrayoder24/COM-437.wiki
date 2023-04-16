@@ -22,3 +22,20 @@ Design (Rough Draft):
 
 ![ahoy wf](https://user-images.githubusercontent.com/90871217/228897079-19480e1c-f8dc-4ebf-b788-a0760d75816e.png)
 
+
+Updates/Changelog:
+v1.1 (4/16/2023)
+There are a lot of aspects to this application the main functionality pieces are:
+-	Sign in/up page features.
+-	Home page will have map functionality. 
+-	Map page will provide search bar to look for other bodies of water
+-	Profile page users can access their profile.
+-	Wiki page allows users to chat and create group messages.
+Future updates:
+-	On map page the function to set “home” to a lake/ocean.
+-	On map page restaurant/gas station “hot spots” data will be available 
+-	On the profile page users can view friends list and user data will be accessible once database is linked
+
+
+
+

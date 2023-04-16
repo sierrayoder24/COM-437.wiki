@@ -25,6 +25,7 @@ Design (Rough Draft):
 
 Updates/Changelog:
 v1.1 (4/16/2023)
+
 There are a lot of aspects to this application the main functionality pieces are:
 -	Sign in/up page features.
 -	Home page will have map functionality. 

@@ -42,6 +42,6 @@ Future updates:
 -       Users will be notified when friends have launched their boat on to the lake/ocean
 
 Crucial Aspects that will be developed after the course period:
--       Linking a database source with user information (right now to log in to the app user is "user" pass is "1234"
+- Linking a database source with user information (right now to log in to the app user is "user" pass is "1234"
 -       Geolocation of users will be enabled to enhanced the map features. 
 

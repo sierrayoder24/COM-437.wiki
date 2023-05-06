@@ -29,16 +29,16 @@ v1.1 (5/5/2023)
 The main goal is to develop the basic features of AHOY! since I will be building this app on a time period longer than the course. 
 
 There are a lot of aspects to this application the main functionality pieces are:
--Sign in/up page features.
--Home page will have world map. 
--Profile page users can access their profile.
--Wiki page allows users to chat and create group messages.
+- Sign in/up page features.
+- Home page will have world map. 
+- Profile page users can access their profile.
+- Wiki page allows users to chat and create group messages.
 
 Future updates:
--	On map page the function to set “home” to a lake/ocean.
--	On map page restaurant/gas station “hot spots” data will be available 
--       Map page will provide search bar to look for other bodies of water
--	On the profile page users can view friends list and user data will be accessible once database is linked
+- On map page the function to set “home” to a lake/ocean.
+- On map page restaurant/gas station “hot spots” data will be available 
+- Map page will provide search bar to look for other bodies of water
+- On the profile page users can view friends list and user data will be accessible once database is linked
 - Users will be notified when friends have launched their boat on to the lake/ocean
 
 Crucial Aspects that will be developed after the course period:
